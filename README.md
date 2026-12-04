@@ -1,6 +1,6 @@
 ### Hi, I'm Bartosz 👋
 
-Backend developer from Wrocław, working mostly in Python. For the past 5 years I've also been building WordPress/WooCommerce plugins and sites for clients on the side (PHP), so I'm used to shipping to production and working with real users. Looking for a junior backend role (Wrocław or remote).
+Backend developer from Wrocław, working mostly in Python. For the past 5 years I've also been building WordPress/WooCommerce plugins and sites for clients on the side (PHP), so I'm used to shipping to production and working with real users. Looking for a Python developer role (Wrocław or remote).
 
 **Stack:** Python · Flask · FastAPI · SQLAlchemy · PostgreSQL / MySQL · pytest · Docker
 
